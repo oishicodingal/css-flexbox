@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            border: 3px solid mediumseagreen;
+            right: 30px;
+        }
+        div.absolute{
+            position: absolute;
+            left: 50px;
+        }
+        div.relative{
+            position: relative;
+            left: 100px;
+        }
+        div.fixed{
+            position: fixed;
+            right: 20px;
+            top: 0px;
+        }
+        div.sticky{
+            position: sticky;
+            top: 1px;
+            left: 20px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS positions</h2>
+    <div>
+        no position property
+    </div>
+    <div class="sticky">
+        this div has stick position.
+    </div>
+    <div class="relatiive">
+        this div has relatiive position
+        <div class="absolute">
+            this div has absolute position
+        </div>
+    </div>
+    <div class="fixed">
+        this div has fixed position
+    </div>
+    <div style="height: 2000px; border: none;">
+         
+    </div>
+</body>
+</html>
